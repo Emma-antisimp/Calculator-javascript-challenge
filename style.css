@@ -1,0 +1,65 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  background-color: rgb(168, 207, 244);
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 50px;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid rgb(127, 172, 211);
+  border-radius: 10px;
+  width: 40%;
+  height: 250px;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+  font-size: large;
+  font-weight: 700;
+  color: rgb(17, 17, 69);
+}
+
+
+
+.btn {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  margin-top: 10px;
+  background-color: rgb(168, 207, 244);
+  color: rgb(3, 63, 119);
+}
+
+.add {
+  margin-bottom: 10px;
+  background-color: rgb(80, 183, 242);
+  border: none;
+  height: 25px;
+  color: rgb(3, 63, 119);
+  border-radius: 3px;
+}
+
+.subtract {
+  margin-bottom: 10px;
+  background-color: rgb(80, 183, 242);
+  border: none;
+  height: 25px;
+  color: rgb(3, 63, 119);
+  border-radius: 3px;
+}
+
+.divide {
+  margin-bottom: 10px;
+  background-color: rgb(80, 183, 242);
+  border: none;
+  height: 25px;
+  color: rgb(3, 63, 119);
+  border-radius: 3px;
+}
+
+.multiply {
+  margin-bottom: 10px;
+  background-color: rgb(80, 183, 242);
+  border: none;
+  height: 25px;
+  color: rgb(3, 63, 119);
+  border-radius: 3px;
+}
